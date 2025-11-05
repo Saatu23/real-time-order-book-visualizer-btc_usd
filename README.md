@@ -8,6 +8,8 @@ A lightweight, high-performance real-time order-book visualizer built with Next.
 
 This README explains how to run the project, the architecture, the main design choices and trade-offs, and how to extend or test the app.
 
+### Live working website: https://real-time-order-book-visualizer-btc.vercel.app/
+
 ---
 
 ## Features
